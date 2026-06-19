@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Əlaqə və Məsləhət üçün Müraciət | CrowdAZ</title>
+  <meta name="description" content="Azərbaycanda qanuni kraud-platforma işə salmaq üçün CrowdAZ ilə əlaqə saxlayın. 24 saat ərzində pulsuz məsləhət.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-in">
+      <a href="index.html" class="logo">Crowd<span>AZ</span></a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Ana səhifə</a>
+        <a href="legal.html" class="nav-link">Hüquqi komplayens</a>
+        <a href="it-platform.html" class="nav-link">İT Platforma</a>
+        <a href="faq.html" class="nav-link">FAQ &amp; Risklər</a>
+        <a href="contact.html" class="nav-link active">Əlaqə</a>
+        <a href="contact.html" class="mobile-only-btn">Start sifariş edin</a>
+      </div>
+      <div class="nav-right">
+        <div class="lang-selector">
+          <a href="../contact.html" class="lang-item">RU</a>
+          <span class="lang-divider">|</span>
+          <span class="lang-item active">AZ</span>
+        </div>
+        <a href="contact.html" class="nav-btn">Start sifariş edin</a>
+        <button class="menu-toggle" aria-label="Menyunu aç">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" style="padding-bottom: 40px;">
+    <div class="wrap">
+      <div class="hero-badge fade-in-up delay-1"><span class="badge">Bizimlə əlaqə</span></div>
+      <h1 class="hero-title fade-in-up delay-2">
+        Pulsuz məsləhət üçün<br>
+        <span class="hl">Bizimlə əlaqə saxlayın</span>
+      </h1>
+      <p class="hero-desc fade-in-up delay-3">
+        2026-cı il AMB qanunvericiliyinə dair suallarınızı cavablandıracağıq və gələcək platformanızın arxitekturasını müəyyən etməyə kömək edəcəyik.
+      </p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CONTACT FORM & DETAILS -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        
+        <!-- Form info details -->
+        <div style="padding-top: 40px;">
+          <h2 style="font-size: 28px; font-weight: 900; margin-bottom: 20px;">Ofisimiz və əlaqə vasitələri</h2>
+          <p style="margin-bottom: 24px; color: var(--text-b); line-height: 1.8;">
+            Biz həm MDB-nin bütün regionları ilə uzaqdan işləyirik, həm də öncədən yazılmaqla Bakıda üz-üzə görüşlər keçiririk.
+          </p>
+          
+          <div style="display: flex; flex-direction: column; gap: 20px;">
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <span style="font-size: 22px;">📍</span>
+              <div>
+                <strong>Ünvan</strong>
+                <p style="color: var(--text-s); font-size: 14px; margin-top: 4px;">Bakı, Azərbaycan · Fintex layihələrinin uzaqdan xidməti</p>
+              </div>
+            </div>
+            
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <span style="font-size: 22px;">✉️</span>
+              <div>
+                <strong>E-poçt</strong>
+                <p style="color: var(--text-s); font-size: 14px; margin-top: 4px;">info@crowdaz.com</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <span style="font-size: 22px;">💬</span>
+              <div>
+                <strong>Cavab müddəti</strong>
+                <p style="color: var(--text-s); font-size: 14px; margin-top: 4px;">İş günlərində 24 saat ərzində.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- The form itself -->
+        <div class="cform" style="margin-top: 0;">
+          <div id="form-fields">
+            <div class="fgroup">
+              <label class="flabel" for="fname">Adınız</label>
+              <input class="finput" type="text" id="fname" placeholder="Ad Soyad">
+            </div>
+            <div class="fgroup">
+              <label class="flabel" for="fphone">Telefon / WhatsApp</label>
+              <input class="finput" type="tel" id="fphone" placeholder="+994 50 000 00 00">
+            </div>
+            <div class="fgroup">
+              <label class="flabel" for="fpkg">Maraqlandığınız paket</label>
+              <select class="finput" id="fpkg">
+                <option value="" disabled selected>Paketi seçin</option>
+                <option value="legal">Only Legal — 25,500 AZN</option>
+                <option value="it">Only IT (White Label) — 42,500 AZN</option>
+                <option value="turnkey">Turnkey (Açar təhvil) — 59,500 AZN ⭐ Tövsiyə edirik</option>
+                <option value="consult">Pulsuz məsləhət</option>
+              </select>
+            </div>
+            <button class="fsubmit" onclick="submitForm()">Müraciəti göndər →</button>
+          </div>
+          <div class="fsuccess" id="fsuccess">
+            <div style="font-size:48px;margin-bottom:14px">✅</div>
+            <h3 style="margin-bottom:8px">Müraciət qəbul olundu!</h3>
+            <p style="color:var(--text-s)">Pulsuz məsləhət üçün 24 saat ərzində sizinlə əlaqə saxlayacağıq.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="foot-in">
+      <div class="foot-logo">Crowd<span>AZ</span> Consulting</div>
+      <div class="foot-loc">📍 Bakı, Azərbaycan · Fintex layihələrinin uzaqdan xidməti</div>
+      <div class="foot-copy">© 2026 CrowdAZ · Bütün hüquqlar qorunur</div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-top -->
+  <a href="#hero" class="scrolltop" id="sttop" aria-label="Yuxarı">
+    <svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="#0f172a" stroke-width="2.5"><polyline points="2,10 7.5,4 13,10"/></svg>
+  </a>
+
+  <!-- Script to pre-select package from query params -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const pkg = urlParams.get('pkg');
+      if (pkg) {
+        const selectEl = document.getElementById('fpkg');
+        if (selectEl) {
+          selectEl.value = pkg;
+        }
+      }
+    });
+  </script>
+  <script src="../main.js"></script>
+</body>
+</html>

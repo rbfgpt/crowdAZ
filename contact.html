@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты и Заявка на консультацию | CrowdAZ</title>
+  <meta name="description" content="Свяжитесь с CrowdAZ для запуска легальной крауд-платформы в Азербайджане. Бесплатная консультация за 24 часа.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-in">
+      <a href="index.html" class="logo">Crowd<span>AZ</span></a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="legal.html" class="nav-link">Юр. компланес</a>
+        <a href="it-platform.html" class="nav-link">IT-Платформа</a>
+        <a href="faq.html" class="nav-link">FAQ &amp; Риски</a>
+        <a href="contact.html" class="nav-link active">Контакты</a>
+        <a href="contact.html" class="mobile-only-btn">Заказать запуск</a>
+      </div>
+      <div class="nav-right">
+        <div class="lang-selector">
+          <span class="lang-item active">RU</span>
+          <span class="lang-divider">|</span>
+          <a href="az/contact.html" class="lang-item">AZ</a>
+        </div>
+        <a href="contact.html" class="nav-btn">Заказать запуск</a>
+        <button class="menu-toggle" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" style="padding-bottom: 40px;">
+    <div class="wrap">
+      <div class="hero-badge fade-in-up delay-1"><span class="badge">Contact Us</span></div>
+      <h1 class="hero-title fade-in-up delay-2">
+        Свяжитесь с нами для<br>
+        <span class="hl">Бесплатной консультации</span>
+      </h1>
+      <p class="hero-desc fade-in-up delay-3">
+        Мы ответим на ваши вопросы по законодательству ЦБА 2026 года и поможем определиться с архитектурой вашей будущей платформы.
+      </p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CONTACT FORM & DETAILS -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        
+        <!-- Form info details -->
+        <div style="padding-top: 40px;">
+          <h2 style="font-size: 28px; font-weight: 900; margin-bottom: 20px;">Наш офис и контакты</h2>
+          <p style="margin-bottom: 24px; color: var(--text-b); line-height: 1.8;">
+            Мы работаем как дистанционно со всеми регионами СНГ, так и проводим очные встречи в Баку по предварительной записи.
+          </p>
+          
+          <div style="display: flex; flex-direction: column; gap: 20px;">
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <span style="font-size: 22px;">📍</span>
+              <div>
+                <strong>Адрес</strong>
+                <p style="color: var(--text-s); font-size: 14px; margin-top: 4px;">Баку, Азербайджан · Дистанционное обслуживание финтех-проектов</p>
+              </div>
+            </div>
+            
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <span style="font-size: 22px;">✉️</span>
+              <div>
+                <strong>Email</strong>
+                <p style="color: var(--text-s); font-size: 14px; margin-top: 4px;">info@crowdaz.com</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 14px; align-items: flex-start;">
+              <span style="font-size: 22px;">💬</span>
+              <div>
+                <strong>Время ответа</strong>
+                <p style="color: var(--text-s); font-size: 14px; margin-top: 4px;">В течение 24 часов в рабочие дни.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- The form itself -->
+        <div class="cform" style="margin-top: 0;">
+          <div id="form-fields">
+            <div class="fgroup">
+              <label class="flabel" for="fname">Ваше имя</label>
+              <input class="finput" type="text" id="fname" placeholder="Имя Фамилия">
+            </div>
+            <div class="fgroup">
+              <label class="flabel" for="fphone">Телефон / WhatsApp</label>
+              <input class="finput" type="tel" id="fphone" placeholder="+994 50 000 00 00">
+            </div>
+            <div class="fgroup">
+              <label class="flabel" for="fpkg">Интересующий пакет</label>
+              <select class="finput" id="fpkg">
+                <option value="" disabled selected>Выберите пакет</option>
+                <option value="legal">Only Legal — 25,500 AZN</option>
+                <option value="it">Only IT (White Label) — 42,500 AZN</option>
+                <option value="turnkey">Turnkey (Под ключ) — 59,500 AZN ⭐ Рекомендуем</option>
+                <option value="consult">Бесплатная консультация</option>
+              </select>
+            </div>
+            <button class="fsubmit" onclick="submitForm()">Отправить заявку →</button>
+          </div>
+          <div class="fsuccess" id="fsuccess">
+            <div style="font-size:48px;margin-bottom:14px">✅</div>
+            <h3 style="margin-bottom:8px">Заявка принята!</h3>
+            <p style="color:var(--text-s)">Мы свяжемся с вами в течение 24 часов для бесплатной консультации.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="foot-in">
+      <div class="foot-logo">Crowd<span>AZ</span> Consulting</div>
+      <div class="foot-loc">📍 Баку, Азербайджан · Дистанционное обслуживание финтех-проектов</div>
+      <div class="foot-copy">© 2026 CrowdAZ · Все права защищены</div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-top -->
+  <a href="#hero" class="scrolltop" id="sttop" aria-label="Наверх">
+    <svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="#0f172a" stroke-width="2.5"><polyline points="2,10 7.5,4 13,10"/></svg>
+  </a>
+
+  <!-- Script to pre-select package from query params -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const pkg = urlParams.get('pkg');
+      if (pkg) {
+        const selectEl = document.getElementById('fpkg');
+        if (selectEl) {
+          selectEl.value = pkg;
+        }
+      }
+    });
+  </script>
+  <script src="main.js"></script>
+</body>
+</html>
